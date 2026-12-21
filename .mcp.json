@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bullflow": {
+      "type": "http",
+      "url": "https://api.bullflow.io/mcp"
+    }
+  }
+}
