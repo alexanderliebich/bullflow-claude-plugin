@@ -3,7 +3,7 @@
   "displayName": "Bullflow",
   "version": "1.0.1",
   "description": "Research options flow, net premium, gamma and vanna exposure, and dark pool trades. Review historical trades and manage your Bullflow alerts.",
-  "icon": "./bullflow_logo_circle_bg.png",
+  "icon": "./.claude-plugin/icon.png",
   "author": {
     "name": "Bullflow LLC",
     "url": "https://www.bullflow.io"
